@@ -36,11 +36,12 @@
 
   <div class="lang">한국어</div>
   <h1>SOWA 개인정보처리방침</h1>
-  <p class="eff">시행일: 2026년 7월 11일</p>
-  <p class="lead">SOWA(이하 "앱")는 이용자의 개인정보를 <strong>수집·저장·전송하지 않습니다.</strong> 모든 사진 처리는 기기 안에서만 이루어집니다.</p>
+  <p class="eff">시행일: 2026년 7월 23일</p>
+  <p class="lead">SOWA(이하 "앱")는 계정이 없고, <strong>사진은 기기 밖으로 전송되지 않습니다.</strong> 모든 사진 처리는 기기 안에서만 이루어집니다. 앱 개선을 위한 <strong>익명 사용 통계</strong>만 수집하며, 광고와 추적(트래킹)은 없습니다.</p>
 
   <h2>1. 수집하는 정보</h2>
-  <p>없습니다. 앱은 계정, 로그인, 회원가입이 없으며 이름·이메일·위치·연락처 등 어떤 개인정보도 수집하지 않습니다. 광고와 추적(트래킹)이 없고, 제3자 분석 SDK를 사용하지 않습니다.</p>
+  <p>앱은 계정, 로그인, 회원가입이 없으며 <strong>이름·이메일·연락처·정확한 위치 등 이용자를 식별할 수 있는 개인정보를 수집하지 않습니다.</strong> 광고가 없고, 광고 식별자(IDFA)를 사용하지 않으며, App Tracking Transparency 의미의 추적을 하지 않습니다.</p>
+  <p>앱 개선을 위해 <strong>익명 사용 통계</strong>만 수집합니다. 자세한 내용은 아래 <a href="#analytics">3. 사용 통계</a>를 참고하세요.</p>
 
   <h2>2. 사진과 카메라</h2>
   <ul>
@@ -48,33 +49,46 @@
     <li><strong>사진 앨범(추가 전용)</strong>: 이용자가 저장을 선택한 결과물만 기기 앨범에 저장합니다. 앱은 이용자의 기존 사진을 읽거나 열람하지 않습니다.</li>
   </ul>
 
-  <h2>3. 진단 정보</h2>
-  <p>앱이 비정상 종료(크래시)되거나 멈춘 경우, iOS의 MetricKit이 제공하는 진단 데이터를 <strong>기기 내부에만</strong> 저장하여 문제 해결에 참고합니다. 이 데이터는 서버로 전송되지 않으며 이용자 식별 정보를 포함하지 않습니다.</p>
+  <h2 id="analytics">3. 사용 통계 (Firebase Analytics)</h2>
+  <p>어떤 기능이 실제로 쓰이는지 파악해 앱을 개선하기 위해, <strong>Google LLC의 Firebase Analytics</strong>를 사용합니다.</p>
+  <ul>
+    <li><strong>수집 항목</strong>: 앱 사용 이벤트(촬영·저장·공유, 편집기 진입, 레시피 저장, 잠금 해제 안내 노출, 구매 결과, 리뷰 안내 응답)와 그에 딸린 값(선택한 필름 룩 이름, 팩 이름, 화질, 저장 누적 수), 구매 상태 구분(무료/구독/팩 보유 수), 그리고 앱 설치 식별자·기기 종류·OS 버전·앱 버전·언어·대략적 지역(도시 수준)입니다.</li>
+    <li><strong>수집하지 않는 것</strong>: <strong>사진과 이미지는 어떤 형태로도 전송되지 않습니다.</strong> 이름·이메일·연락처·정확한 위치·광고 식별자(IDFA)도 수집하지 않습니다.</li>
+    <li><strong>목적</strong>: 앱 기능 개선과 오류 파악. 광고 목적으로 사용하지 않습니다.</li>
+    <li><strong>이용자 식별</strong>: 수집된 정보는 이용자 개인의 신원과 연결되지 않으며, 다른 앱·웹사이트에서의 활동을 추적하는 데 사용되지 않습니다.</li>
+    <li><strong>제3자 이전</strong>: 위 정보는 Google LLC가 운영하는 서버에 저장·처리되며, 해외로 이전될 수 있습니다. Google은 <strong>본 방침과 동등한 수준의 보호</strong>를 제공하는 조건으로만 처리합니다. Google의 처리 방침은 <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>, Firebase의 데이터 처리 안내는 <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>를 참고하세요.</li>
+    <li><strong>보관 기간</strong>: 수집된 이벤트 데이터는 최대 14개월 후 자동 삭제됩니다.</li>
+    <li><strong>거부·철회</strong>: 앱 내 <strong>설정 → 사용 통계 보내기</strong>를 끄면 수집이 즉시 중단됩니다. 이미 수집된 데이터의 삭제를 원하시면 아래 문의 이메일로 요청해 주세요.</li>
+  </ul>
 
-  <h2>4. 결제</h2>
+  <h2>4. 진단 정보</h2>
+  <p>앱이 비정상 종료(크래시)되거나 멈춘 경우, iOS의 MetricKit이 제공하는 진단 데이터를 <strong>기기 내부에만</strong> 저장하여 문제 해결에 참고합니다. 이 진단 데이터는 외부로 전송되지 않으며 이용자 식별 정보를 포함하지 않습니다.</p>
+
+  <h2>5. 결제</h2>
   <p>인앱 구매(필터 팩·구독)는 Apple의 App Store가 처리합니다. 결제 정보는 Apple이 관리하며, 앱은 이용자의 카드·결제 수단 정보에 접근하지 않습니다.</p>
 
-  <h2>5. 데이터 보관 및 이전</h2>
-  <p>촬영·저장한 사진과 필터 설정은 이용자의 기기에만 저장됩니다. 앱을 삭제하면 앱 내부에 저장된 데이터도 함께 삭제됩니다.</p>
+  <h2>6. 데이터 보관 및 이전</h2>
+  <p>촬영·저장한 <strong>사진과 필터 설정은 이용자의 기기에만</strong> 저장됩니다. 앱을 삭제하면 앱 내부에 저장된 데이터도 함께 삭제됩니다. 위 3항의 사용 통계는 예외로, Google 서버에 보관되며 보관 기간이 지나면 자동 삭제됩니다.</p>
 
-  <h2>6. 아동</h2>
-  <p>앱은 아동으로부터 어떠한 개인정보도 수집하지 않습니다.</p>
+  <h2>7. 아동</h2>
+  <p>앱은 아동을 대상으로 하지 않으며, 아동으로부터 식별 가능한 개인정보를 의도적으로 수집하지 않습니다.</p>
 
-  <h2>7. 문의</h2>
+  <h2>8. 문의</h2>
   <p>개인정보 관련 문의: <a href="mailto:cksgurwkd12@gmail.com">cksgurwkd12@gmail.com</a></p>
 
-  <h2>8. 변경</h2>
+  <h2>9. 변경</h2>
   <p>본 방침이 변경되면 이 페이지에 갱신하며 시행일을 함께 표기합니다.</p>
 
   <hr>
 
   <div class="lang">English</div>
   <h1>SOWA Privacy Policy</h1>
-  <p class="eff">Effective: July 11, 2026</p>
-  <p class="lead">SOWA (the "App") does <strong>not collect, store, or transmit</strong> your personal data. All photo processing happens entirely on your device.</p>
+  <p class="eff">Effective: July 23, 2026</p>
+  <p class="lead">SOWA (the "App") has no accounts, and <strong>your photos never leave your device.</strong> All photo processing happens entirely on your device. We collect only <strong>anonymous usage statistics</strong> to improve the App. There are no ads and no tracking.</p>
 
   <h2>1. Information We Collect</h2>
-  <p>None. The App has no account, login, or sign-up, and does not collect your name, email, location, contacts, or any personal information. There are no ads, no tracking, and no third-party analytics SDKs.</p>
+  <p>The App has no account, login, or sign-up, and <strong>does not collect your name, email, contacts, precise location, or any information that identifies you.</strong> There are no ads, no advertising identifier (IDFA), and no tracking in the App Tracking Transparency sense.</p>
+  <p>We collect only <strong>anonymous usage statistics</strong> to improve the App — see <a href="#analytics-en">3. Usage Analytics</a> below.</p>
 
   <h2>2. Photos &amp; Camera</h2>
   <ul>
@@ -82,22 +96,34 @@
     <li><strong>Photos (add-only)</strong>: only the results you choose to save are written to your photo library. The App does not read or browse your existing photos.</li>
   </ul>
 
-  <h2>3. Diagnostics</h2>
-  <p>If the App crashes or hangs, diagnostic data provided by iOS MetricKit is stored <strong>only on your device</strong> to help fix issues. It is never transmitted to any server and contains no identifying information.</p>
+  <h2 id="analytics-en">3. Usage Analytics (Firebase Analytics)</h2>
+  <p>To understand which features are actually used and improve the App, we use <strong>Firebase Analytics</strong> from Google LLC.</p>
+  <ul>
+    <li><strong>What we collect</strong>: in-app events (capture, save, share, opening the editor, saving a recipe, unlock prompts shown, purchase outcomes, review-prompt answers) with their attributes (selected film look, pack name, quality, cumulative saves), your purchase tier (free / subscriber / number of packs owned), plus an app-instance identifier, device model, OS version, app version, language, and coarse (city-level) region.</li>
+    <li><strong>What we never collect</strong>: <strong>your photos and images are never transmitted in any form.</strong> We also do not collect your name, email, contacts, precise location, or advertising identifier (IDFA).</li>
+    <li><strong>Purpose</strong>: improving App features and diagnosing problems. Never used for advertising.</li>
+    <li><strong>Not linked to you</strong>: this data is not linked to your identity and is not used to track you across other apps or websites.</li>
+    <li><strong>Third party</strong>: the data is stored and processed on servers operated by Google LLC and may be transferred internationally. Google processes it only under terms providing <strong>protection equivalent to this policy</strong>. See <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>.</li>
+    <li><strong>Retention</strong>: collected event data is automatically deleted after at most 14 months.</li>
+    <li><strong>Opt out</strong>: turn off <strong>Settings → Send usage statistics</strong> in the App to stop collection immediately. To request deletion of data already collected, email us at the address below.</li>
+  </ul>
 
-  <h2>4. Purchases</h2>
+  <h2>4. Diagnostics</h2>
+  <p>If the App crashes or hangs, diagnostic data provided by iOS MetricKit is stored <strong>only on your device</strong> to help fix issues. This diagnostic data is never transmitted and contains no identifying information.</p>
+
+  <h2>5. Purchases</h2>
   <p>In-app purchases (filter packs and subscription) are handled by Apple's App Store. Payment information is managed by Apple; the App has no access to your card or payment details.</p>
 
-  <h2>5. Data Storage &amp; Transfer</h2>
-  <p>Photos you take or save and your filter settings live only on your device. Deleting the App also removes the data it stored.</p>
+  <h2>6. Data Storage &amp; Transfer</h2>
+  <p><strong>Photos you take or save and your filter settings live only on your device.</strong> Deleting the App also removes the data it stored. The usage analytics described in section 3 are the exception: they are held on Google servers and deleted automatically after the retention period.</p>
 
-  <h2>6. Children</h2>
-  <p>The App does not knowingly collect any personal information from children.</p>
+  <h2>7. Children</h2>
+  <p>The App is not directed at children and does not knowingly collect identifiable personal information from children.</p>
 
-  <h2>7. Contact</h2>
+  <h2>8. Contact</h2>
   <p>Privacy questions: <a href="mailto:cksgurwkd12@gmail.com">cksgurwkd12@gmail.com</a></p>
 
-  <h2>8. Changes</h2>
+  <h2>9. Changes</h2>
   <p>If this policy changes, we will update this page and revise the effective date above.</p>
 
   <footer>© 2026 SOWA. This page is served for the SOWA iOS app's App Store privacy-policy requirement.</footer>
